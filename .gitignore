@@ -4,6 +4,10 @@ node_modules/
 # Environment variables
 .env
 
+# Test files with hardcoded keys (ignore from git)
+server/test_key_hardcoded.js
+server/list_models.js
+
 # Uploads
 server/uploads/
 
